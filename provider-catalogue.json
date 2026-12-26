@@ -1,0 +1,50 @@
+{
+  "note": "Catalogue only. None of these services is connected by this prototype.",
+  "categories": {
+    "payment_and_banking": [
+      "NIBSS (approved Nigerian participation)",
+      "Licensed local banks",
+      "International remittance partners",
+      "Card issuing and processing partners"
+    ],
+    "identity_and_compliance": [
+      "KYC/ KYB provider",
+      "Sanctions screening",
+      "Fraud scoring",
+      "Case management"
+    ],
+    "communications": [
+      "SMS gateway",
+      "Transactional email provider",
+      "Voice/USSD provider"
+    ],
+    "cloud_and_security": [
+      "AWS",
+      "Microsoft Azure",
+      "Google Cloud",
+      "Cloudflare",
+      "SIEM",
+      "EDR",
+      "WAF",
+      "IDS/IPS"
+    ],
+    "satellite_and_broadcast": [
+      "Starlink",
+      "Eutelsat OneWeb",
+      "Viasat",
+      "SES",
+      "Intelsat",
+      "NIGCOMSAT",
+      "DStv/GOtv",
+      "StarTimes"
+    ],
+    "radio_and_navigation": [
+      "FM/AM/DAB+ receiver",
+      "Software-defined radio receiver",
+      "GPS",
+      "Galileo",
+      "GLONASS",
+      "BeiDou"
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#081426">
+  <meta name="description" content="Global Pilgrim Bank — Banking Without Borders">
+  <title>Global Pilgrim Bank | Banking Without Borders</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="loginView" class="login-shell">
+    <div class="login-art">
+      <div class="brand-mark">GP<span>B</span></div>
+      <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+      <div class="login-copy">
+        <p class="eyebrow">GLOBAL FINANCIAL TECHNOLOGY</p>
+        <h1>Banking<br><em>Without Borders.</em></h1>
+        <p>One connected platform for people, businesses and global financial services.</p>
+        <div class="trust-line"><span class="pulse"></span> Secure platform preview · Demo environment</div>
+      </div>
+      <div class="globe">◎</div>
+    </div>
+    <div class="login-panel">
+      <div class="brand-row"><div class="mini-mark">GPB</div><div><b>GLOBAL PILGRIM BANK</b><small>INTERNATIONAL FINANCIAL PLATFORM</small></div></div>
+      <div class="login-form">
+        <p class="eyebrow gold">WELCOME BACK</p>
+        <h2>Sign in to your workspace</h2>
+        <p class="muted">Use the demonstration login to preview the dashboard.</p>
+        <label for="username">Username</label><input id="username" autocomplete="username" value="admin">
+        <label for="password">Password</label><input id="password" type="password" autocomplete="current-password" value="PilgrimDemo2026!">
+        <button id="loginBtn" class="primary wide">Access dashboard <span>→</span></button>
+        <p id="loginError" class="error" aria-live="polite"></p>
+        <div class="demo-note"><b>Demo access</b><br>Username: admin · Password: PilgrimDemo2026!</div>
+        <p class="fine">Prototype only. No real customer funds, credentials or payment processing.</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="appView" class="app hidden">
+    <aside class="sidebar" id="sidebar">
+      <div class="side-brand"><div class="mini-mark">GPB</div><div><b>GLOBAL PILGRIM</b><small>BANKING PLATFORM</small></div></div>
+      <div class="workspace"><span class="status-dot"></span> DEMO ENVIRONMENT</div>
+      <nav id="navigation">
+        <p class="nav-label">WORKSPACE</p>
+        <button class="nav-item active" data-page="overview">▦ <span>Overview</span></button>
+        <button class="nav-item" data-page="accounts">▤ <span>Accounts & wallets</span></button>
+        <button class="nav-item" data-page="transactions">⇄ <span>Transactions</span></button>
+        <button class="nav-item" data-page="business">⌂ <span>Business network</span></button>
+        <p class="nav-label">OPERATIONS</p>
+        <button class="nav-item" data-page="security">⬡ <span>Security centre</span></button>
+        <button class="nav-item" data-page="terminal">▣ <span>Global terminal</span></button>
+        <button class="nav-item" data-page="integrations">⌘ <span>API & integrations</span></button>
+        <button class="nav-item" data-page="networks">◎ <span>Network directory</span></button>
+        <p class="nav-label">ADMINISTRATION</p>
+        <button class="nav-item" data-page="customers">♙ <span>Customer management</span></button>
+        <button class="nav-item" data-page="reports">▥ <span>Reports & audit</span></button>
+        <button class="nav-item" data-page="settings">⚙ <span>Platform settings</span></button>
+      </nav>
+      <div class="sidebar-bottom"><div class="support-box"><b>Need assistance?</b><p>Operations support workspace</p><a href="mailto:support@globalpilgrim.example">Contact support ↗</a></div><button id="logoutBtn" class="logout">↪ Sign out</button></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button id="menuBtn" class="icon-btn" aria-label="Toggle navigation">☰</button>
+        <div><div class="crumb">Global Pilgrim / <b id="pageCrumb">Overview</b></div><div class="page-heading" id="pageHeading">Command overview</div></div>
+        <div class="top-actions"><span class="environment">● DEMO</span><button class="icon-btn" title="Notifications">♧</button><div class="avatar">GP</div></div>
+      </header>
+
+      <section class="page active-page" id="page-overview">
+        <div class="welcome-row"><div><p class="eyebrow gold">FRIDAY, 26 DECEMBER 2026</p><h1>Good day, Administrator.</h1><p class="muted">Here is your platform operations snapshot.</p></div><button class="outline" data-goto="reports">View reports ↗</button></div>
+        <div class="notice"><span>ⓘ</span><div><b>Prototype environment</b><p>All figures and network events shown here are sample data. Connect verified providers before handling real transactions.</p></div></div>
+        <div class="stat-grid">
+          <article class="stat-card"><div class="stat-top">Platform accounts <span>↗</span></div><strong>12,480</strong><small class="positive">+8.4% this month</small></article>
+          <article class="stat-card"><div class="stat-top">Transactions today <span>⇄</span></div><strong>3,842</strong><small class="positive">+3.2% vs yesterday</small></article>
+          <article class="stat-card"><div class="stat-top">Pending reviews <span>◷</span></div><strong>18</strong><small class="warning-text">Requires review</small></article>
+          <article class="stat-card"><div class="stat-top">Security alerts <span>⬡</span></div><strong>04</strong><small class="positive">No critical incidents</small></article>
+        </div>
+        <div class="content-grid">
+          <article class="panel wide-panel"><div class="panel-head"><div><h3>Platform activity</h3><p class="muted">Illustrative transaction volume</p></div><span class="tag">LAST 7 DAYS</span></div><div class="chart"><div class="chart-y"><span>4k</span><span>3k</span><span>2k</span><span>1k</span><span>0</span></div><div class="bars"><i style="height:45%"></i><i style="height:63%"></i><i style="height:52%"></i><i style="height:77%"></i><i style="height:61%"></i><i style="height:88%"></i><i style="height:72%"></i></div></div><div class="chart-labels"><span>Sat</span><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span></div></article>
+          <article class="panel"><div class="panel-head"><div><h3>Operations health</h3><p class="muted">Local application status</p></div><span class="live-tag">● STATUS</span></div><div class="health-row"><span>Web application</span><b class="healthy">Operational</b></div><div class="health-row"><span>API service</span><b class="healthy">Demo mode</b></div><div class="health-row"><span>Payment rails</span><b class="pending">Not connected</b></div><div class="health-row"><span>Satellite feeds</span><b class="pending">Not connected</b></div><div class="health-row"><span>Security telemetry</span><b class="healthy">Sample data</b></div></article>
+        </div>
+        <article class="panel"><div class="panel-head"><div><h3>Recent activity</h3><p class="muted">Sample events for interface preview</p></div><button class="text-btn" data-goto="transactions">View all →</button></div><div class="table-wrap"><table><thead><tr><th>REFERENCE</th><th>EVENT</th><th>CHANNEL</th><th>TIME</th><th>STATUS</th></tr></thead><tbody><tr><td>GPB-DEMO-10482</td><td>Wallet credit simulation</td><td>Internal</td><td>09:42</td><td><span class="pill success">Completed · Demo</span></td></tr><tr><td>GPB-DEMO-10481</td><td>Transfer review example</td><td>API sandbox</td><td>09:31</td><td><span class="pill review">Review</span></td></tr><tr><td>GPB-DEMO-10480</td><td>New device sign-in example</td><td>Web</td><td>09:12</td><td><span class="pill info">Logged</span></td></tr></tbody></table></div></article>
+      </section>
+
+      <section class="page" id="page-accounts"><div class="section-intro"><h1>Accounts & wallets</h1><p>Manage account products and wallet configuration.</p></div><div class="stat-grid"><article class="stat-card"><div class="stat-top">Wallet products</div><strong>04</strong><small>NGN · USD · GBP · EUR templates</small></article><article class="stat-card"><div class="stat-top">Card programmes</div><strong>02</strong><small>Provider integration required</small></article><article class="stat-card"><div class="stat-top">Virtual accounts</div><strong>01</strong><small>Sandbox configuration only</small></article></div><div class="panel"><h3>Product catalogue</h3><div class="product-list"><div><b>GPB Personal</b><span>Individual wallet and account services</span></div><div><b>GPB Business</b><span>Merchant and business collections</span></div><div><b>Pilgrim Wallet</b><span>Multi-currency wallet interface</span></div><div><b>PGC Digital Asset</b><span>Asset listing subject to legal and technical review</span></div></div></div></section>
+
+      <section class="page" id="page-transactions"><div class="section-intro"><h1>Transaction operations</h1><p>Monitor payment events, transfer states and reconciliation.</p></div><div class="notice"><span>⚑</span><div><b>Payment safety</b><p>Never credit a customer based only on a browser request or unverified webhook. Verify provider signatures, idempotency and settlement records on the server.</p></div></div><div class="panel"><h3>Transaction configuration</h3><div class="field-grid"><label>Webhook endpoint<input readonly value="/api/gpb/webhooks/transfer"></label><label>Originating institution<input value="Global Pilgrim Bank · 999"></label><label>Payment rail<select><option>Not connected — configure provider</option><option>NIBSS partner integration</option><option>International partner rail</option></select></label><label>Reconciliation mode<select><option>Manual review required</option><option>Automated after verified settlement</option></select></label></div><p class="fine">NIBSS is a Nigerian payment infrastructure provider, not a universal global clearing network. Other countries require their own approved rails and partners.</p></div></section>
+
+      <section class="page" id="page-business"><div class="section-intro"><h1>Global Pilgrim business network</h1><p>Connect merchants, enterprises and service providers.</p></div><div class="feature-grid"><div class="feature-card"><b>Merchant marketplace</b><p>Merchant profiles, product catalogues, checkout and settlement partner integration.</p></div><div class="feature-card"><b>Global remittance</b><p>Cross-border transfer workflows through authorised providers.</p></div><div class="feature-card"><b>Pilgrim Exchange</b><p>Market data and trading interface architecture; execution requires approved providers.</p></div><div class="feature-card"><b>Rewards & loyalty</b><p>Referral, cashback and loyalty programme configuration.</p></div></div></section>
+
+      <section class="page" id="page-security"><div class="section-intro"><h1>Security operations centre</h1><p>Defensive monitoring, alert triage and incident response.</p></div><div class="notice"><span>⬡</span><div><b>Authorised monitoring only</b><p>Monitor systems and devices you own or are authorised to administer. This console does not hack, disable or damage third-party equipment.</p></div></div><div class="stat-grid"><article class="stat-card"><div class="stat-top">Open alerts</div><strong>04</strong><small class="warning-text">Sample telemetry</small></article><article class="stat-card"><div class="stat-top">Protected assets</div><strong>128</strong><small>Inventory example</small></article><article class="stat-card"><div class="stat-top">Policy status</div><strong>96%</strong><small class="positive">Example score</small></article></div><div class="panel"><h3>Security capabilities</h3><div class="check-grid"><span>✓ Login anomaly detection</span><span>✓ MFA and device trust</span><span>✓ IP reputation checks</span><span>✓ Rate limiting and WAF</span><span>✓ Endpoint detection integration</span><span>✓ Firewall and IDS/IPS events</span><span>✓ Audit logging</span><span>✓ Incident containment playbooks</span><span>✓ Backup and recovery checks</span><span>✓ SIEM event forwarding</span></div></div><div class="panel"><h3>Device and network asset fields</h3><div class="field-grid"><label>Asset name<input placeholder="e.g. HQ edge router"></label><label>Asset type<input placeholder="Router / firewall / server"></label><label>IP address<input placeholder="Private or public IP"></label><label>MAC / serial identifier<input placeholder="Authorised asset identifier"></label><label>Gateway / network segment<input placeholder="Gateway or VLAN"></label><label>Protocol / service<input placeholder="HTTPS, DNS, SSH..."></label><label>Vendor / model<input placeholder="Manufacturer and model"></label><label>Owner / location<input placeholder="Team and site"></label></div><p class="fine">Do not collect passwords, private keys, SIM identifiers or personal device data without a lawful purpose and explicit authorisation.</p></div></section>
+
+      <section class="page" id="page-terminal"><div class="section-intro"><h1>Global monitoring terminal</h1><p>Resizable operational workspace for approved telemetry sources.</p></div><div class="terminal-toolbar"><span class="live-tag">● LOCAL DEMO TELEMETRY</span><button class="outline small" id="minTerminal">Minimise</button><button class="outline small" id="fullTerminal">Full screen</button><button class="outline small" id="resetTerminal">Reset layout</button></div><div class="terminal-grid" id="terminalGrid"><div class="terminal-window"><div class="terminal-title">NETWORK HEALTH <span>—</span></div><div class="terminal-body"><div class="metric-big">99.2<span>%</span></div><p>Illustrative availability metric</p><div class="signal-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div><div class="terminal-window"><div class="terminal-title">SECURITY EVENT STREAM <span>—</span></div><div class="terminal-body code-lines"><p>[09:42:11] INFO · Demo firewall event received</p><p>[09:41:52] INFO · MFA policy active</p><p>[09:40:03] WARN · Sample unusual login pattern</p><p>[09:38:44] INFO · Audit service ready</p><p>[09:35:20] INFO · No live sensor connected</p></div></div><div class="terminal-window"><div class="terminal-title">CONNECTED ASSET INVENTORY <span>—</span></div><div class="terminal-body"><div class="asset-line"><b>HQ-EDGE-01</b><span>Router · Demo</span><em>Inventory only</em></div><div class="asset-line"><b>GPB-WAF-01</b><span>Web firewall · Demo</span><em>Inventory only</em></div><div class="asset-line"><b>CORE-DB-01</b><span>Database · Demo</span><em>Inventory only</em></div></div></div><div class="terminal-window"><div class="terminal-title">SATELLITE / RADIO / VIDEO FEEDS <span>—</span></div><div class="terminal-body feed-placeholder"><div class="radar">◎</div><b>No authorised live feed connected</b><p>Connect a licensed feed, receiver or camera gateway in Integrations.</p></div></div></div><div class="panel"><h3>Terminal feed connection checklist</h3><p class="muted">Provider credentials, receiver hardware, location permissions, network bandwidth and lawful access are required for real feeds. This prototype does not claim to receive satellite signals.</p></div></section>
+
+      <section class="page" id="page-integrations"><div class="section-intro"><h1>API & integration centre</h1><p>Configure approved providers, credentials and webhook endpoints.</p></div><div class="notice"><span>⌘</span><div><b>Keep secrets server-side</b><p>Never paste production API keys into this page or commit them to a public repository. Use environment variables or a secrets manager.</p></div></div><div class="panel"><h3>Global Pilgrim API configuration</h3><div class="field-grid"><label>API base URL<input value="/api/gpb"></label><label>Transfer webhook<input readonly value="/api/gpb/webhooks/transfer"></label><label>Originating institution<input value="Global Pilgrim Bank · 999"></label><label>Session reference<input placeholder="Set by server; do not publish session tokens"></label><label>Default protocol<select><option>HTTPS / TLS 1.2+</option><option>HTTPS / TLS 1.3</option></select></label><label>Webhook verification<select><option>Signature verification required</option><option>Not configured — do not enable live payments</option></select></label></div><button class="primary" id="saveConfig">Save demo configuration</button><span id="saveStatus" class="muted inline-status"></span></div><div class="panel"><h3>Provider integration catalogue</h3><div class="integration-list" id="integrationList"></div></div></section>
+
+      <section class="page" id="page-networks"><div class="section-intro"><h1>Global network directory</h1><p>Provider catalogue and integration planning. Listing a provider does not mean GPB is connected to it.</p></div><div class="filter-row"><input id="networkSearch" placeholder="Search providers, technology or category..."><select id="networkCategory"><option value="all">All categories</option><option>Satellite internet</option><option>Satellite navigation</option><option>Mobile networks</option><option>Cloud & infrastructure</option><option>Security</option><option>Broadcast & streaming</option><option>Radio technology</option><option>Nigerian infrastructure</option></select></div><div class="provider-grid" id="providerGrid"></div></section>
+
+      <section class="page" id="page-customers"><div class="section-intro"><h1>Customer management</h1><p>Customer onboarding and support workflows.</p></div><div class="feature-grid"><div class="feature-card"><b>Identity verification</b><p>Integrate a KYC provider and define jurisdiction-specific checks.</p></div><div class="feature-card"><b>Customer support</b><p>Case management, dispute tracking and service-level monitoring.</p></div><div class="feature-card"><b>Account controls</b><p>Risk-based restrictions, customer notifications and approval trails.</p></div></div></section>
+      <section class="page" id="page-reports"><div class="section-intro"><h1>Reports & audit</h1><p>Operational reporting and tamper-evident audit records.</p></div><div class="panel"><h3>Reports to implement</h3><div class="check-grid"><span>✓ Daily transaction reconciliation</span><span>✓ Provider settlement report</span><span>✓ Suspicious activity queue</span><span>✓ Administrator action log</span><span>✓ Customer complaint register</span><span>✓ Availability and incident report</span><span>✓ API usage and latency report</span><span>✓ Data access audit</span></div></div></section>
+      <section class="page" id="page-settings"><div class="section-intro"><h1>Platform settings</h1><p>Organisation profile, jurisdiction and access configuration.</p></div><div class="panel"><h3>Organisation profile</h3><div class="field-grid"><label>Platform name<input value="Global Pilgrim Bank"></label><label>Tagline<input value="Banking Without Borders"></label><label>Primary operating market<input value="Configure operating jurisdictions"></label><label>Legal entity / licence reference<input placeholder="Enter verified legal entity details"></label><label>Support email<input placeholder="support@your-domain"></label><label>Default currency<select><option>NGN</option><option>USD</option><option>GBP</option><option>EUR</option></select></label></div><p class="fine">Do not describe GPB as a central bank or claim regulatory exemption unless its legal status and authorisations support that description.</p></div></section>
+
+      <footer>© 2026 Global Pilgrim Bank · Prototype workspace · Banking Without Borders</footer>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
