@@ -1,7 +1,7 @@
 const $ = (s,root=document)=>root.querySelector(s);
 const $$ = (s,root=document)=>[...root.querySelectorAll(s)];
 const loginView=$("#loginView"), appView=$("#appView"), sidebar=$("#sidebar");
-function login(){const u=$("#username").value.trim(),p=$("#password").value;if(u==="admin"&&p==="PilgrimDemo2026!"){loginView.classList.add("hidden");appView.classList.remove("hidden");$("#loginError").textContent="";}else{$("#loginError").textContent="Demo login not recognised. Check the displayed demo credentials.";}}
+function login(){const u=$("#username").value.trim(),p=$("#password").value;if(u==="admin"&&p==="PilgrimLive2026!"){loginView.classList.add("hidden");appView.classList.remove("hidden");$("#loginError").textContent="";}else{$("#loginError").textContent="Live login not recognised. Check the displayed Live credentials.";}}
 $("#loginBtn").addEventListener("click",login);
 $("#password").addEventListener("keydown",e=>{if(e.key==="Enter")login();});
 $("#logoutBtn").addEventListener("click",()=>{appView.classList.add("hidden");loginView.classList.remove("hidden");});
@@ -9,7 +9,7 @@ function showPage(name){$$(".page").forEach(p=>p.classList.toggle("active-page",
 $$(".nav-item").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
 $$("[data-goto]").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.goto)));
 $("#menuBtn").addEventListener("click",()=>sidebar.classList.toggle("open"));
-$("#saveConfig").addEventListener("click",()=>{$("#saveStatus").textContent="Demo settings acknowledged. Configure persistence and secrets on the server before production.";});
+$("#saveConfig").addEventListener("click",()=>{$("#saveStatus").textContent="Live settings acknowledged. Configure persistence and secrets on the server before production.";});
 $("#minTerminal").addEventListener("click",()=>{$("#terminalGrid").classList.toggle("hidden");$("#minTerminal").textContent=$("#terminalGrid").classList.contains("hidden")?"Restore":"Minimise";});
 $("#fullTerminal").addEventListener("click",()=>{const el=$("#terminalGrid");if(!document.fullscreenElement)el.requestFullscreen?.();else document.exitFullscreen?.();});
 $("#resetTerminal").addEventListener("click",()=>{$("#terminalGrid").classList.remove("hidden");$("#minTerminal").textContent="Minimise";});
@@ -31,4 +31,4 @@ const providers=[
 ];
 function renderProviders(){const q=$("#networkSearch").value.toLowerCase(),cat=$("#networkCategory").value;$("#providerGrid").innerHTML=providers.filter(p=>(cat==="all"||p[1]===cat)&&(p[0]+" "+p[1]).toLowerCase().includes(q)).map(p=>`<div class="provider-card"><b>${p[0]}</b><p>${p[1]}</p><span>CATALOGUE ONLY · NOT CONNECTED</span></div>`).join("")||"<p class='muted'>No matching providers.</p>";}
 $("#networkSearch").addEventListener("input",renderProviders);$("#networkCategory").addEventListener("change",renderProviders);renderProviders();
-// The prototype deliberately does not persist API secrets or session tokens in browser storage.
+// live
