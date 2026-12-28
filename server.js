@@ -12,7 +12,10 @@ app.use(helmet({contentSecurityPolicy:{directives:{
   defaultSrc:["'self'"], scriptSrc:["'self'"], styleSrc:["'self'","'unsafe-inline'"],
   imgSrc:["'self'","data:"], connectSrc:["'self'"], objectSrc:["'none'"],
   frameAncestors:["'none'"], upgradeInsecureRequests: process.env.NODE_ENV==="production"?[]:null
-}}}));
+}
+    ADMIN_USERNAME=your_admin_username
+ADMIN_PASSWORD=your_Admin01_password
+SESSION_SECRET=your_long_random_secret                                  }}));
 app.use(rateLimit({windowMs:60_000,max:120,standardHeaders:true,legacyHeaders:false}));
 app.use(express.json({limit:"256kb"}));
 
